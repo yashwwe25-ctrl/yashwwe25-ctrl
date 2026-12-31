@@ -1,16 +1,51 @@
-## Hi there 👋
+Hi, I'm Yash Vardhan Tiwari 👋
 
-<!--
-**yashwwe25-ctrl/yashwwe25-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Editorial & Publishing Professional
 
-Here are some ideas to get you started:
+I have experience in academic publishing, editorial coordination and content operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My professional interests include:
+
+Academic Publishing
+
+Manuscript Editorial Workflows
+
+Peer Review Coordination
+
+Copy Editing & Proofreading
+
+Reference Management
+
+Research Documentation
+
+Content Quality and Operations
+
+Professional Experience
+
+Assistant Managing Editor – Pulsus Health Tech
+
+Coordinated editorial and peer-review workflows.
+
+Communicated with authors and stakeholders.
+
+Supported manuscript processing and editorial quality.
+
+Skills
+
+Editorial Coordination
+
+Academic Publishing
+
+Microsoft Office
+
+Research Documentation
+
+Proofreading
+
+Content Management
+
+Career Interests
+
+Exploring opportunities in international publishing, editorial operations and remote content management.
+
+📍 Gurugram, India
